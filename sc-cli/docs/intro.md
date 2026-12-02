@@ -54,4 +54,15 @@ Explore all available commands:
 sc commands
 ```
 
+## Using an AI Coding Assistant
+
+Prefer to work with an AI coding tool such as Claude Code? Install the Solace Cloud CLI Agent Skills and let your assistant drive `sc` for you:
+
+```bash
+claude plugin marketplace add dishantlangayan/solace-cloud-cli-skills
+claude plugin install solace-cloud-cli@solace-cloud-cli-skills
+```
+
+Then start with the `getting-started` skill, which walks you through signing in and setting up your org. Ask your assistant *"Help me get started with the Solace Cloud CLI"*, or invoke it directly with `/solace-cloud-cli:getting-started`. See [Agent Skills](./getting-started/skills.md) for the full list of skills and other supported tools.
+
 That's it for this 5 min tutorial. Explore the docs for other capabilities and features. Enjoy!

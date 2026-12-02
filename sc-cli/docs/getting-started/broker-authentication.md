@@ -286,7 +286,7 @@ sc broker logout --all --no-prompt
 
 ## Where is the Authentication Information Stored?
 
-All authenticated brokers are stored locally in the user's home directory: `~/.sc/brokers.json` on MacOS/Linux or `%USERPROFILE%\.sc\brokers.json` on Windows.
+All authenticated brokers are stored locally in the user's home directory: `~/.solace/sc/cli/brokers.json` on MacOS/Linux or `%USERPROFILE%\.solace\sc\cli\brokers.json` on Windows.
 
 ### Security
 

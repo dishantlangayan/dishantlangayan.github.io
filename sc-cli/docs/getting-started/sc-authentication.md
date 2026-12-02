@@ -101,7 +101,7 @@ sc account logout --all
 
 ## Where is the Authentication Information Stored?
 
-All authorized Solace Cloud accounts are stored locally in the user's home directory: `~/.sc/orgs.json` on MacOS/Linux or `%USERPROFILE%\orgs.json`.
+All authorized Solace Cloud accounts are stored locally in the user's home directory: `~/.solace/sc/cli/orgs.json` on MacOS/Linux or `%USERPROFILE%\.solace\sc\cli\orgs.json` on Windows.
 
 Tokens are stored securely using AES-256-GCM encryption. The CLI stores a randomly generated master key in the OS keychain, and combine it with machine ID, to provide a higher level of security. This provides:
 1. Strong security through OS-level protection
