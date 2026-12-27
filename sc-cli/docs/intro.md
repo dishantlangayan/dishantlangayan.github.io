@@ -16,7 +16,7 @@ Get started by installing the CLI using Node.js package manager.
 
 ### What you'll need
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
+- [Node.js](https://nodejs.org/en/download/) version 22.0 or above:
   - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
 - [Solace Cloud API Token](https://docs.solace.com/Cloud/ght_api_tokens.htm)
 
